@@ -124,6 +124,7 @@ Courses, tutorials, and educational materials.
 - [Udemy PowerPoint Courses](https://www.udemy.com/) — Presentation design and PowerPoint training.
 - [Presentation Process](https://www.presentation-process.com/) — Presentation design tutorials.
 - [SlideScience](https://slidescience.co/) — Presentation design techniques and resources.
+- [ChartReceipt recorded mismatch walkthrough](https://github.com/israeldi/flamingo-api-examples/tree/main/chartreceipt) — Free fictional PowerPoint example comparing stored chart and embedded-workbook values, with a readable receipt, coverage and original downloads; the checker is a separate paid skill.
 
 ## Communities
 
