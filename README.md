@@ -58,6 +58,7 @@ Resources for improving presentation design and storytelling.
 - [Adobe Express](https://www.adobe.com/express/) — Content creation and presentation assets.
 - [Unsplash](https://unsplash.com/) — Free high-quality photography.
 - [Pexels](https://www.pexels.com/) — Free stock photos and videos.
+- [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background) - Free background remover for slide graphics, with transparent PNG downloads and no signup.
 
 ## Icons & Illustrations
 
