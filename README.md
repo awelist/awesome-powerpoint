@@ -113,6 +113,7 @@ Platforms incorporating AI into presentation creation.
 - [Tome](https://tome.app/) — AI storytelling and presentation tool.
 - [Canva Magic Design](https://www.canva.com/) — AI-assisted design workflows.
 - [SlidesAI](https://www.slidesai.io/) — AI presentation generation.
+- [Orkas](https://orkas.ai/agents/ppt-maker/) — Desktop AI workspace whose built-in PptMaker turns notes, briefs, and reports into editable PowerPoint decks with a slide outline and review notes.
 
 ## Learning Resources
 
