@@ -114,6 +114,7 @@ Platforms incorporating AI into presentation creation.
 - [Canva Magic Design](https://www.canva.com/) — AI-assisted design workflows.
 - [SlidesAI](https://www.slidesai.io/) — AI presentation generation.
 - [Orkas](https://orkas.ai/agents/ppt-maker/) — Desktop AI workspace whose built-in PptMaker turns notes, briefs, and reports into editable PowerPoint decks with a slide outline and review notes.
+- [Unflatten](https://unflatten-slides.pages.dev/) — Chrome extension and web app that rebuilds NotebookLM (Gemini Notebook) slide downloads, which are flat images, as editable PowerPoint text boxes. Runs locally; 3 slides per deck free, paid one-time unlock.
 
 ## Learning Resources
 
