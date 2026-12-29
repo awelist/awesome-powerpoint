@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, templates, add-ins, design resources, automation tools, learning materials, and communities for Microsoft PowerPoint.
+
+Microsoft PowerPoint remains one of the most widely used presentation platforms for business, education, research, sales, training, and public speaking. Modern PowerPoint workflows increasingly combine design, storytelling, data visualization, automation, collaboration, and AI-powered content creation.
+
+This list is intended for professionals, educators, researchers, students, designers, consultants, trainers, marketers, and anyone creating presentations with PowerPoint.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Official Resources](#official-resources)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, templates, add-ins, design resources, automation tools, learning materials, and communities for Microsoft PowerPoint.
-
-Microsoft PowerPoint remains one of the most widely used presentation platforms for business, education, research, sales, training, and public speaking. Modern PowerPoint workflows increasingly combine design, storytelling, data visualization, automation, collaboration, and AI-powered content creation.
-
-This list is intended for professionals, educators, researchers, students, designers, consultants, trainers, marketers, and anyone creating presentations with PowerPoint.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Official Resources
 
