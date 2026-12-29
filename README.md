@@ -126,6 +126,7 @@ Courses, tutorials, and educational materials.
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — PowerPoint courses and learning paths.
 - [Udemy PowerPoint Courses](https://www.udemy.com/) — Presentation design and PowerPoint training.
 - [Presentation Process](https://www.presentation-process.com/) — Presentation design tutorials.
+- [SlidePeel picture slide exercise](https://zuythu3-sudo.github.io/slidepeel/fix-slide-text.html) — Practice editing a date in PowerPoint and compare the original poster, the embedded picture and the reopened slide.
 - [SlideScience](https://slidescience.co/) — Presentation design techniques and resources.
 - [ChartReceipt recorded mismatch walkthrough](https://github.com/israeldi/flamingo-api-examples/tree/main/chartreceipt) — Free fictional PowerPoint example comparing stored chart and embedded-workbook values, with a readable receipt, coverage and original downloads; the checker is a separate paid skill.
 
