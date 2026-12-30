@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of tools, templates, add-ins, design resources, automation tools, learning materials, and communities for Microsoft PowerPoint.
 
@@ -10,7 +10,7 @@ Microsoft PowerPoint remains one of the most widely used presentation platforms 
 
 This list is intended for professionals, educators, researchers, students, designers, consultants, trainers, marketers, and anyone creating presentations with PowerPoint.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -142,15 +142,15 @@ Communities and discussion groups for presentation professionals.
 
 ## Related Awesome Lists
 
-- [Awesome Excel](https://github.com/brandonhimpfen/awesome-excel) — Spreadsheet tools, automation, and analysis resources.
-- [Awesome Business Intelligence](https://github.com/brandonhimpfen/awesome-business-intelligence) — Business intelligence tools and resources.
-- [Awesome Data Analytics](https://github.com/brandonhimpfen/awesome-data-analytics) — Analytics platforms and workflows.
-- [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Data science tools and educational resources.
-- [Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing) — Marketing tools and resources.
-- [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Online education platforms and resources.
-- [Awesome Self-Learning](https://github.com/brandonhimpfen/awesome-self-learning) — Resources for independent learning.
-- [Awesome Finance](https://github.com/brandonhimpfen/awesome-finance) — Finance tools, datasets, and resources.
-- [Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data) — Open datasets and data resources.
+- [Awesome Excel](https://github.com/awelist/awesome-excel) — Spreadsheet tools, automation, and analysis resources.
+- [Awesome Business Intelligence](https://github.com/awelist/awesome-business-intelligence) — Business intelligence tools and resources.
+- [Awesome Data Analytics](https://github.com/awelist/awesome-data-analytics) — Analytics platforms and workflows.
+- [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Data science tools and educational resources.
+- [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing) — Marketing tools and resources.
+- [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Online education platforms and resources.
+- [Awesome Self-Learning](https://github.com/awelist/awesome-self-learning) — Resources for independent learning.
+- [Awesome Finance](https://github.com/awelist/awesome-finance) — Finance tools, datasets, and resources.
+- [Awesome Open Data](https://github.com/awelist/awesome-open-data) — Open datasets and data resources.
 
 ## Contribute
 
